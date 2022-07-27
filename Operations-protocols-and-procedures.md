@@ -1,4 +1,4 @@
-# MC Role and Hack-night Protocols and procedures
+# Hack-night Protocols and MC Role 
 # 
 **6:15:** invite people to: Introduce themselves to someone they do not know and answer two questions: what do you do Why are you here? 
 
