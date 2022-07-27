@@ -8,6 +8,10 @@
 
 7:15 The breakouts sessions are finished and breakout facilitators help people find what which skill building / project working group they want to "hack" in.
 
+## For Breakout facilitators
+
+7:15 Breakout facilitators remind participants of options for the hacking groups
+
 
 
 
