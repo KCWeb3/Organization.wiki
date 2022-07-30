@@ -1,1 +1,1 @@
-Welcome to the Operations-and-Governance- wiki!
+Welcome to the KCWeb3 Organization Wiki!
